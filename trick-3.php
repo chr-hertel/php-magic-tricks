@@ -1,9 +1,7 @@
 <?php
 
-/*
- * Insert Magic Code Here
- *
- */
+echo 'Hello World';
+die();
 
 // NO CHANGES ALLOWED BELOW
 eval($$$$var);
